@@ -3,8 +3,8 @@
 
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --color-primary: #EF4444;
-  --color-secondary: #B91C1C;
+  --color-primary: #7DFF81;
+  --color-secondary: #00FF75;
 }
 
 :root {
